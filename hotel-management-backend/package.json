@@ -1,0 +1,13 @@
+{
+  "name": "hotel-management-backend",
+  "version": "1.0.0",
+  "description": "Hotel Management System - Backend LLD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
